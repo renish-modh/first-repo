@@ -1,5 +1,1 @@
-# first-repo
-this is firt repo in githhub
-<br>
-this is change 
-author 
+this is the main readme file 
